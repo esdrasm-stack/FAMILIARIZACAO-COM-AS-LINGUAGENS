@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Notas e Média</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="notas-container">
+    <div class="nota">Nota 1: <input type="number" id="nota1" /></div>
+    <div class="nota">Nota 2: <input type="number" id="nota2" /></div>
+    <div class="nota">Nota 3: <input type="number" id="nota3" /></div>
+    <div class="nota">Nota 4: <input type="number" id="nota4" /></div>
+
+    <button onclick="calcularMedia()">Calcular Média</button>
+
+    <!-- Resultado com média -->
+  <details id="resultadoDetalhes" style="margin-top: 20px;">
+  <summary>Ver resultado da média</summary>
+  <div class="media" id="resultadoMedia">Média: --</div>
+  <div class="situacao" id="situacaoAluno">Situação: --</div>
+</details>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
